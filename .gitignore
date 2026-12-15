@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.vscode/
+~$*.xlsx
+.DS_Store
+
+# generated files (recreate by running the scripts)
+billbuddy_base_schedule.csv
+billbuddy_schedule_with_growth.csv
+billbuddy_all_scenarios.csv
+clean_revenue.csv
+billbuddy_scenario_comparison.xlsx
